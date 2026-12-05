@@ -4,7 +4,7 @@
 
 **Актуальная сборка — 0.5.41 alpha.** Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25.
 
-[Релизы и сборки](https://github.com/thebeerwizard/cubicalcocietymod/releases) · [История обновлений](CHANGELOG.md) · [Моды, авторы и лицензии](MOD-CREDITS.md)
+[Скачать сборку для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.41/CubicalSociety-0.5.41-Prism-Fabulously-Optimized-26.3.mrpack) · [Страница релиза](https://github.com/thebeerwizard/cubicalcocietymod/releases/tag/v0.5.41) · [История обновлений](CHANGELOG.md) · [Моды, авторы и лицензии](MOD-CREDITS.md)
 
 ## Что есть в игре
 
@@ -16,7 +16,7 @@
 
 ## Установка в Prism Launcher
 
-1. Скачайте файл `CubicalSociety-0.5.41-Prism-Fabulously-Optimized-26.3.mrpack` из раздела [Releases](https://github.com/thebeerwizard/cubicalcocietymod/releases).
+1. Скачайте [сборку CubicalSociety 0.5.41 для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.41/CubicalSociety-0.5.41-Prism-Fabulously-Optimized-26.3.mrpack) в формате `.mrpack`.
 2. В Prism Launcher нажмите **Добавить сборку → Импорт** и выберите скачанный файл. Лаунчер установит Fabric и загрузит зависимости из Modrinth.
 3. Запустите сборку на Java 25. В новом мире откройте «Полевой справочник», который выдаётся при первом входе.
 
