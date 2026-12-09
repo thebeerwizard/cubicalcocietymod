@@ -1,13 +1,13 @@
-# Состав сборки CubicalSociety 0.5.41
+# Состав сборки CubicalSociety 0.5.55
 
-Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содержит 56 модов и один ресурспак. Ссылки на конкретные файлы и контрольные суммы записаны в `modrinth.index.json`.
+Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содержит 57 модов и один ресурспак. Ссылки на конкретные файлы и контрольные суммы записаны в `modrinth.index.json`.
 
 ## Моды внутри архива
 
 | Мод | Версия | Авторы и лицензия |
 | --- | --- | --- |
-| CubicalSociety | `0.5.41` | [crazybutnotvery](https://www.youtube.com/@crazybutnotvery) |
-| [Minecraft Transit Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway) | `4.1.0-beta.2+26.3.civicfront.9` | Jonathan Ho и участники MTR. Адаптация для CubicalSociety. [MIT](licenses/MTR-MIT.txt) |
+| CubicalSociety | `0.5.55` | [crazybutnotvery](https://www.youtube.com/@crazybutnotvery) |
+| [Minecraft Transit Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway) | `4.1.0-beta.2+26.3.civicfront.13` | Jonathan Ho и участники MTR. Адаптация для CubicalSociety. [MIT](licenses/MTR-MIT.txt) |
 
 ## Компоненты, загружаемые из Modrinth
 
@@ -17,6 +17,7 @@ Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содер�
 | --- | --- | --- | --- | --- |
 | [\[EMF\] Entity Model Features](https://modrinth.com/mod/entity-model-features) | [`3.3.12-fabric-26.3`](https://modrinth.com/mod/entity-model-features/version/vF6qLXsA) | [Traben](https://modrinth.com/user/Traben) | [LGPL-3.0-only](https://spdx.org/licenses/LGPL-3.0-only.html) | клиент |
 | [\[ETF\] Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) | [`7.2.7-fabric-26.3`](https://modrinth.com/mod/entitytexturefeatures/version/svwZ2o4d) | [Traben](https://modrinth.com/user/Traben) | [LGPL-3.0-only](https://spdx.org/licenses/LGPL-3.0-only.html) | клиент |
+| [Advanced Guns](https://modrinth.com/mod/advanced-guns) | [`pre-release-1.0.0`](https://modrinth.com/mod/advanced-guns/version/fQnjM85c) | [Myowiri](https://github.com/Myowiri) | All Rights Reserved | клиент и сервер |
 | [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) | [`0.7.0+beta.3+26.3-fabric`](https://modrinth.com/mod/animaticarefabricated/version/6kPLR90Q) | [Coredex](https://modrinth.com/user/Coredex) | [LGPL-3.0-only](https://spdx.org/licenses/LGPL-3.0-only.html) | клиент |
 | [Better Block Entities](https://modrinth.com/mod/better-block-entities) | [`1.4.0+mc26.3`](https://modrinth.com/mod/better-block-entities/version/FU2tstk7) | [cseden](https://modrinth.com/user/cseden) | [LGPL-3.0-or-later](https://spdx.org/licenses/LGPL-3.0-or-later.html) | клиент |
 | [Better Mount HUD](https://modrinth.com/mod/better-mount-hud) | [`1.3.1`](https://modrinth.com/mod/better-mount-hud/version/M3Fe5t0L) | [Lortseam](https://modrinth.com/user/Lortseam) | [GPL-3.0-only](https://spdx.org/licenses/GPL-3.0-only.html) | клиент |
@@ -76,3 +77,7 @@ Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содер�
 - [Fabulously Optimized Authors и robotkoer](https://modrinth.com/modpack/fabulously-optimized) — настройки адаптированы из [Fabulously Optimized 15.0.0-beta.4](https://github.com/Fabulously-Optimized/fabulously-optimized/releases/tag/v15.0.0-beta.4). [BSD-3-Clause](licenses/Fabulously-Optimized.txt).
 - Данные об изображениях флагов и встроенных MIDI собраны в отдельных файлах. [Флаги](licenses/FLAG-SOURCES.md) · [Гимны](licenses/ANTHEM-CREDITS.md).
 - Проекты сохраняют собственные лицензии. Условия для каждого проекта доступны по указанным ссылкам.
+
+## Опциональная интеграция
+
+[TacOps 1.3.0](https://modrinth.com/mod/tacops/version/gYI2HCbU) — Teri, All Rights Reserved. Поддерживается при отдельной установке.
