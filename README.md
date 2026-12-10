@@ -2,9 +2,9 @@
 
 Мод для Minecraft Java, в котором игроки основывают города и государства, договариваются с соседями и строят общую транспортную сеть. Можно играть одному с поселениями ИИ или вместе с друзьями.
 
-**Последняя версия мода — 0.5.55 alpha.** Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25.
+**Последняя подготовленная сборка — 0.5.56 alpha.** Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25.
 
-[Опубликованная сборка 0.5.41 для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.41/CubicalSociety-0.5.41-Prism-Fabulously-Optimized-26.3.mrpack) · [Что изменилось в 0.5.55](CHANGELOG.md#0555) · [История обновлений](CHANGELOG.md) · [Моды и авторы](MOD-CREDITS.md)
+[Скачать опубликованную сборку 0.5.55 для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.55/CubicalSociety-0.5.55-Prism-Fabulously-Optimized-26.3.mrpack) · [Что изменилось в 0.5.56](CHANGELOG.md#0556--2026-12-10) · [История обновлений](CHANGELOG.md) · [Моды и авторы](MOD-CREDITS.md)
 
 ## Что есть в игре
 
@@ -14,19 +14,21 @@
 - **Железнодорожный транспорт.** Выбирайте станции и платформы в меню «Транспорт». Мод прокладывает пути на основе портированного MTR. У линий можно менять интервал, цену посадки и скорость. Станции можно расширять, а пассажиры могут смотреть схему сети и сверяться с табло. Маршруты проходят через тоннели под деревнями и в обход защищённых городов.
 - **Мультиплеер.** В сборке есть Essential для приглашений, а также JourneyMap, Distant Horizons и оптимизации на базе Fabulously Optimized.
 
-## Что нового в 0.5.55
+## Что нового в 0.5.56
 
-После подтверждения мобилизации игрок получает пистолет и 32 патрона один раз за кампанию. При полном инвентаре выдача ждёт свободного места. Сборка для Prism устанавливает Advanced Guns. Отдельный JAR также поддерживает TacOps.
+Сепаратистский шаблон запускает войну с государством, на территории которого основана новая страна. Кампания продолжается после захвата очередного поселения. Поворот и номера станций помогают управлять сетью. Планировщик ищет несколько вариантов объезда, а на панели лифта виден этаж кабины.
+
+[История всех версий и даты сборок](VERSIONS.md)
 
 ## Установка в Prism Launcher
 
-1. Скачайте [опубликованную сборку CubicalSociety для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.41/CubicalSociety-0.5.41-Prism-Fabulously-Optimized-26.3.mrpack) в формате `.mrpack`.
+1. Скачайте [опубликованную сборку CubicalSociety для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.55/CubicalSociety-0.5.55-Prism-Fabulously-Optimized-26.3.mrpack) в формате `.mrpack`.
 2. В Prism Launcher нажмите **Добавить сборку → Импорт** и выберите скачанный файл. Лаунчер установит Fabric и загрузит зависимости из Modrinth.
 3. Запустите сборку на Java 25. В новом мире откройте «Полевой справочник», который выдаётся при первом входе.
 
 Архив содержит CubicalSociety, порт MTR, настройки сборки и список авторов. Остальные моды и ресурспак Prism скачивает по закреплённым исходным ссылкам. Для первого импорта нужен интернет.
 
-Для ручной установки нужен Fabric API. Железнодорожная интеграция версии 0.5.55 использует порт MTR civicfront.13. Файлы этой версии будут доступны в [Releases](https://github.com/thebeerwizard/cubicalcocietymod/releases).
+Для установки отдельного JAR нужен Fabric API. Железнодорожная интеграция использует порт MTR civicfront.14. Файлы 0.5.56 появятся в [Releases](https://github.com/thebeerwizard/cubicalcocietymod/releases).
 
 ## Обратная связь
 

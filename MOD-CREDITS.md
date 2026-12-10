@@ -1,4 +1,4 @@
-# Состав сборки CubicalSociety 0.5.55
+# Состав сборки CubicalSociety 0.5.56
 
 Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содержит 57 модов и один ресурспак. Ссылки на конкретные файлы и контрольные суммы записаны в `modrinth.index.json`.
 
@@ -6,8 +6,8 @@ Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25. Сборка содер�
 
 | Мод | Версия | Авторы и лицензия |
 | --- | --- | --- |
-| CubicalSociety | `0.5.55` | [crazybutnotvery](https://www.youtube.com/@crazybutnotvery) |
-| [Minecraft Transit Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway) | `4.1.0-beta.2+26.3.civicfront.13` | Jonathan Ho и участники MTR. Адаптация для CubicalSociety. [MIT](licenses/MTR-MIT.txt) |
+| CubicalSociety | `0.5.56` | [crazybutnotvery](https://www.youtube.com/@crazybutnotvery) |
+| [Minecraft Transit Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway) | `4.1.0-beta.2+26.3.civicfront.14` | Jonathan Ho и участники MTR. Адаптация для CubicalSociety. [MIT](licenses/MTR-MIT.txt) |
 
 ## Компоненты, загружаемые из Modrinth
 
