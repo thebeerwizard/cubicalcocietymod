@@ -2,9 +2,9 @@
 
 Мод для Minecraft Java, в котором игроки основывают города и государства, договариваются с соседями и строят общую транспортную сеть. Можно играть одному с поселениями ИИ или вместе с друзьями.
 
-**Последняя подготовленная сборка — 0.9.0-pre.8.4.** Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25.
+**Предварительный релиз — 0.9.0-pre.8.4.** Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25.
 
-[Скачать опубликованную сборку 0.5.55 для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.55/CubicalSociety-0.5.55-Prism-Fabulously-Optimized-26.3.mrpack) · [Что изменилось в pre.8.4](CHANGELOG.md) · [История обновлений](CHANGELOG.md) · [Моды и авторы](MOD-CREDITS.md)
+[Скачать опубликованную сборку 0.9.0-pre.8.4 для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.9.0-pre.8.4/CubicalSociety-0.9.0-pre.8.4-Interface-26.3.mrpack) · [Что изменилось в pre.8.4](CHANGELOG.md) · [История обновлений](CHANGELOG.md) · [Моды и авторы](MOD-CREDITS.md)
 
 ## Что есть в игре
 
@@ -23,7 +23,7 @@
 
 ## Установка в Prism Launcher
 
-1. Скачайте [опубликованную сборку CubicalSociety для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.5.55/CubicalSociety-0.5.55-Prism-Fabulously-Optimized-26.3.mrpack) в формате `.mrpack`.
+1. Скачайте [опубликованную сборку CubicalSociety для Prism](https://github.com/thebeerwizard/cubicalcocietymod/releases/download/v0.9.0-pre.8.4/CubicalSociety-0.9.0-pre.8.4-Interface-26.3.mrpack) в формате `.mrpack`.
 2. В Prism Launcher нажмите **Добавить сборку → Импорт** и выберите скачанный файл. Лаунчер установит Fabric и загрузит зависимости из Modrinth.
 3. Запустите сборку на Java 25. В новом мире откройте «Полевой справочник», который выдаётся при первом входе.
 
